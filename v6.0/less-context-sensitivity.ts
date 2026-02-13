@@ -12,7 +12,19 @@ callIt({
     produce: (x: number) => x * 2,
 });
 
-// Method syntax - no errors!
+// Works, no issues same as v5
+callIt({
+    produce: (x: number) => x * 2,
+    consume: y => y.toFixed(),
+});
+
+// Works fine, `x` is inferred to be a number.
+callIt({
+    produce(x: number) { return x * 2; },
+    consume(y) { return y.toFixed(); },
+});
+
+// Method syntax - no errors! v6 solves this issues
 callIt({
     consume(y) { return y.toFixed(); }, //No error here
 

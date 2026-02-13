@@ -4,13 +4,19 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "type": "module",
   "packageManager": "pnpm@10.12.4",
   "devDependencies": {
     "typescript": "6.0.0-beta"
+  },
+  "dependencies": {
+    "@js-temporal/polyfill": "^0.5.1",
+    "temporal": "^0.7.1"
   }
 }
